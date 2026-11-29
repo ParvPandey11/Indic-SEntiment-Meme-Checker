@@ -1,0 +1,2 @@
+# Install after requirements.txt for the optional local web demo.
+gradio>=4.0

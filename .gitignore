@@ -1,0 +1,15 @@
+data/trainImages/
+data/valImages/
+data/testImages/
+data/csv/*
+data/processed/*
+!data/csv/.gitkeep
+!data/processed/.gitkeep
+runs/*
+!runs/.gitkeep
+*.pt
+*.pth
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.venv/
